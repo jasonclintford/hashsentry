@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hashsentry"
+version = "0.1.0"
+description = "A small CLI for SHA-256 filesystem baseline and change detection."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "HashSentry Maintainers" }
+]
+license = { text = "MIT" }
+keywords = ["hashing", "integrity", "forensics", "cli", "sha256"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Security",
+]
+
+[project.scripts]
+hashsentry = "hashsentry.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
